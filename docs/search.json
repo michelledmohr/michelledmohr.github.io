@@ -1,31 +1,10 @@
 [
   {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
-    "section": "",
-    "text": "I welcome inquiries about my research, potential collaborations, or general questions.\n\nEmail michelledmohr@ucsb.edu\nMailing Address Bren School of Environmental Science & Management University of California, Santa Barbara Santa Barbara, CA 93106\nGitHub github.com/michelledmohr"
-  },
-  {
     "objectID": "cv.html",
     "href": "cv.html",
     "title": "Curriculum Vitae",
     "section": "",
     "text": "Download my CV (PDF)\n\n\n&lt;p&gt;\nYour browser does not support iframes. &lt;a href=\"cv/MichelleD_Mohr_CV.pdf\"&gt;Download the CV here.&lt;/a&gt;\n&lt;/p&gt;"
-  },
-  {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Research",
-    "section": "",
-    "text": "Broadly, my dissertation research addresses how multiple disturbances are changing in their behaviors, fueled by ongoing climate change."
-  },
-  {
-    "objectID": "research.html#current-research",
-    "href": "research.html#current-research",
-    "title": "Research",
-    "section": "Current Research",
-    "text": "Current Research\n\n\n\n\n\n\nJoint Dynamic Species Distribution Models to Reduce Bycatch in the Eastern Tropical Pacific\nWe are using joint dynamic species distribution models (JDSDMs) to model species caught as target catch and bycatch within industrial tuna fisheries in the Eastern Tropical Pacific (ETP) to characterize bycatch risk. I am leading work to forecast these interactions in near real time to identify areas that minimize bycatch while maximizing target catch.\n\n\n\n\n\n\n\n\n\nClimate Change and Management Impacts on California Fishing Grounds\nWe are measuring how the distribution of California state-managed fishing grounds changed from 1980–2024 and how management, market forces, and climate variability influence those changes.\n\n\n\n\n\n\n\n\n\nConnectivity of Highly Migratory Species Within West Coast National Marine Sanctuaries"
   },
   {
     "objectID": "publications.html",
@@ -40,6 +19,27 @@
     "title": "Publications",
     "section": "",
     "text": "Langlois, T., C. Spencer, B. A. Gibbons, K. J. Griffin, K. Adams, C. Aston, N. Barrett, A. Bastiaansen, D. Beach, A. Bernard, T. Bond, G. R. Carey, J. E. Caselle, K. Cieri, G. H. Cummins, K. Cure, S. de Lestang, J. Fitzhardinge, A. Giraldo-Ospina, G. Grammer, D. R. Guilfoyle, C. Henderson, S. Hickey, J. Hicks, R. Hovey, C. Huveneers, D. Ierodiaconou, J. Keesing, N. Knott, J. L. Lavers, S. Lindfield, J. Lindholm, S. Mastrantonis, K. Matthews, M. L. Navarro, J. Partridge, D. Pelletier, C. V. H. Piggott, R. Przeslawski, B. Radford, M. Rees, R. Reynolds, F. A. Rolim, A. Smith, F. Spencer, R. Starr, S. Thompson, I. Webb, W. Webb, S. Whitmarsh, J. Williams, and J. Monk. Benthic Observation Survey System (BOSS) for surveys of marine benthic habitats. Methods in Ecology and Evolution. https://doi.org/10.1111/2041-210X.70010\n\nMatthews, K., R. Fields, K. Cieri, J. Mohay, M. Gleason, R. Starr. Stereo-video landers can rapidly assess marine fish diversity and community assemblages. Frontiers in Marine Science. https://doi.org/10.3389/fmars.2024.1368083\n\nMatthews, K., J. Mohay, J. Todd, R. Starr. 2022. Bycatch in the California halibut (Paralichthys californicus) trawl fishery. Bulletin of the Southern California Academy of Sciences. 121(2): 88–109.\n\nAraujo, G., C. Legaspi, K. Matthews, A. Ponzo, A. Chin, M. Manjaji-Matsumoto B. 2020. Citizen science sheds light on the cryptic ornate eagle ray Aetomylaeus vespertilio. Aquatic Conservation: Marine and Freshwater Ecosystems. 30:10."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "I welcome inquiries about my research, potential collaborations, or general questions.\n\nEmail michelledmohr@ucsb.edu\nMailing Address Bren School of Environmental Science & Management University of California, Santa Barbara Santa Barbara, CA 93106\nGitHub github.com/michelledmohr"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Broadly, my dissertation research addresses how multiple disturbances are changing in their behaviors, fueled by ongoing climate change."
+  },
+  {
+    "objectID": "research.html#current-research",
+    "href": "research.html#current-research",
+    "title": "Research",
+    "section": "Current Research",
+    "text": "Current Research\n\n\n\n\n\n\nJoint Dynamic Species Distribution Models to Reduce Bycatch in the Eastern Tropical Pacific\nWe are using joint dynamic species distribution models (JDSDMs) to model species caught as target catch and bycatch within industrial tuna fisheries in the Eastern Tropical Pacific (ETP) to characterize bycatch risk. I am leading work to forecast these interactions in near real time to identify areas that minimize bycatch while maximizing target catch.\n\n\n\n\n\n\n\n\n\nClimate Change and Management Impacts on California Fishing Grounds\nWe are measuring how the distribution of California state-managed fishing grounds changed from 1980–2024 and how management, market forces, and climate variability influence those changes.\n\n\n\n\n\n\n\n\n\nConnectivity of Highly Migratory Species Within West Coast National Marine Sanctuaries"
   },
   {
     "objectID": "index.html#about-me",
