@@ -1,0 +1,18 @@
+---
+title: "Contact"
+---
+
+I welcome inquiries about my research, potential collaborations, or general questions.
+
+---
+
+**Email**
+[michelledmohr@ucsb.edu](mailto:michelledmohr@ucsb.edu)
+
+**Mailing Address**
+Bren School of Environmental Science & Management
+University of California, Santa Barbara
+Santa Barbara, CA 93106
+
+**GitHub**
+[github.com/michelledmohr](https://github.com/michelledmohr)
