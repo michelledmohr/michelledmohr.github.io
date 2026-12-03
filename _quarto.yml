@@ -1,1 +1,28 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - google6f5b9ca603795926.html
+website:
+  title: "Michelle D. Mohr"
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: cv.qmd
+        text: CV
+      - href: contact.qmd
+        text: Contact
+  page-footer:
+    center: "© 2026 Michelle D. Mohr &nbsp;|&nbsp; Bren School of Environmental Science & Management"
 
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    page-layout: full
