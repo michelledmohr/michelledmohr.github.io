@@ -1,0 +1,38 @@
+---
+title: ""
+---
+
+```{=html}
+<div class="hero-banner">
+  <div class="hero-overlay">
+    <h1 class="hero-title">Michelle D. Mohr</h1>
+  </div>
+</div>
+```
+
+::: {.about-section}
+
+:::: {.about-grid}
+
+::: {.about-photo}
+![](images/headshot.jpeg){.headshot}
+
+**Michelle D. Mohr** (she/her)
+PhD Candidate, Bren School
+University of California, Santa Barbara
+[michelledmohr@ucsb.edu](mailto:michelledmohr@ucsb.edu)
+:::
+
+::: {.about-text}
+## About Me
+
+I am a PhD Candidate at the [Bren School of Environmental Science and Management](https://bren.ucsb.edu/) at UC Santa Barbara, advised by [Joan Dudney](https://chrismfree.com/). My research focuses on forest ecology and disturbance interactions. I am especially interested in how forest respond to multiple disturbances, including drought, fire, and invasive tree diseases, like white pine blister rust (WPBR).
+
+Prior to Bren, I obtained my master's degree from California State University Dominguez Hills, where my research focused on major drought reconstructions using dendrochronology methods in the American Southwest.
+
+During my free time, I like to garden, play guitar, and cook new foods with friends and family! 
+:::
+
+::::
+
+:::
